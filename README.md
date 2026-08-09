@@ -1,16 +1,16 @@
-# 💰 Educador Financeiro Inteligente
+💰 Educador Financeiro Inteligente
 
-Projeto desenvolvido para o **Desafio Criativo da DIO**, com o objetivo de idealizar um **Educador Financeiro Inteligente utilizando Inteligência Artificial**.
+Projeto desenvolvido para o Desafio Criação da DIO, com o objetivo de idealizar um Educador Financeiro Inteligente utilizando Inteligência Artificial.
 
-## 🎯 Objetivo
+🎯 Objetivo
 
-Criar uma solução capaz de ajudar **famílias a controlar o orçamento doméstico, planejar metas financeiras e desenvolver conhecimentos de educação financeira**.
+Criar uma solução capaz de ajudar famílias a controlar o orçamento doméstico, planejar metas financeiras e desenvolver conhecimentos de educação financeira.
 
-## 👨‍👩‍👧‍👦 Público-alvo
+👨‍👩‍👧‍👦 Público-alvo
 
 Famílias que desejam melhorar sua organização financeira e tomar decisões mais conscientes sobre dinheiro.
 
-## 🤖 Proposta da IA
+🤖 Proposta da IA
 
 O Educador Financeiro Inteligente deverá:
 
@@ -33,13 +33,13 @@ O Educador Financeiro Inteligente deverá:
 - Alertas e recomendações personalizadas;
 - Conteúdos educativos sobre finanças.
 
-## 📄 Prompt do projeto
+📄 Prompt do projeto
 
 O prompt utilizado para estruturar a proposta está disponível no arquivo:
 
-**[educador_financeiro_inteligente.md](educador_financeiro_inteligente.md)**
+[educador_financeiro_inteligente.md](educador_financeiro_inteligente.md)
 
-## 🛠️ Tecnologias e conceitos
+🛠️ Tecnologias e conceitos
 
 - Inteligência Artificial Generativa
 - Engenharia de Prompt
@@ -48,10 +48,8 @@ O prompt utilizado para estruturar a proposta está disponível no arquivo:
 - GitHub
 - Markdown
 
-## 📌 Status
+📌 Status
 
-**Em fase de prototipação/conceituação.**
+Em fase de prototipação/conceituação.
 
----
-
-Desenvolvido como parte dos desafios de aprendizagem da **DIO**.
+Desenvolvido por Fernando Andrade como parte dos desafios de aprendizagem DIO
